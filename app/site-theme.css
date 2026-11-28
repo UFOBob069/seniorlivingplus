@@ -1,0 +1,125 @@
+/* Shared tactile brand treatment for every page, not just the homepage. */
+:root { --coral: #d68d76; --clay-line: #e4d6c8; --clay-shadow: 0 5px 0 #ded4c444, 0 14px 30px -25px #70543d66; }
+.page-hero {
+  background: url('/images/paper-grain.svg'), radial-gradient(ellipse at 90% 30%, #f1d9c8aa, transparent 65%), var(--paper);
+  border-color: var(--clay-line);
+  padding-block: 2.8rem;
+}
+.illustrated-hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(240px, 1fr); gap: 2.8rem; align-items: center; }
+.interior-hero-copy { min-width: 0; }
+.interior-hero-copy .hero-description { max-width: 50ch; }
+.interior-hero-copy h1 span { background: linear-gradient(transparent 89%, #eaa18a66 89%, #eaa18a66 97%, transparent 97%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.page-art { position: relative; isolation: isolate; width: 100%; max-width: 380px; margin-inline: auto; }
+.page-art::before { content: ''; position: absolute; z-index: -1; inset: 12% 2% 5%; border-radius: 47% 53% 42% 58%; background: #ebcbb56b; transform: rotate(-7deg); }
+.page-art--workspace::before { background: #d8e5d7a1; inset: 7% 0; transform: rotate(6deg); }
+.page-art img { display: block; width: 100%; height: auto; }
+.planning-ticket .page-art { max-width: 210px; margin: -1rem auto .7rem; }
+.icon-box, .credit-icon { background: url('/images/paper-grain.svg'), linear-gradient(145deg, #f7f8ed, #d7e4d4); border: 1px solid #ccd9c5; border-radius: 17px 17px 17px 7px; box-shadow: 0 3px 0 #c8d3be77; }
+.pricing-card, .solution-card, .planning-ticket, .price-panel, .contact-form, .support-panel, .custom-panel, .credit, .example-panel {
+  border-radius: 24px;
+  border: 1px solid var(--clay-line);
+  box-shadow: var(--clay-shadow);
+  background-image: url('/images/paper-grain.svg');
+}
+.pricing-card, .solution-card { background-color: #f4f7ef; }
+.pricing-card:nth-child(3n+2), .solution-card:nth-child(3n+2) { background-color: #fdf0e8; }
+.pricing-card:nth-child(3n+3), .solution-card:nth-child(3n+3) { background-color: #edf3f7; }
+.pricing-card>svg, .about-values article>svg, .working-steps article>svg {
+  width: 58px; height: 58px; padding: 13px; border-radius: 18px 18px 18px 7px;
+  background: url('/images/paper-grain.svg'), linear-gradient(145deg,#fffaf0,#e9d1ae);
+  color: var(--teal); border: 1px solid #deceaf; box-shadow: 0 3px 0 #d9c9a866;
+}
+.pricing-card:nth-child(3n+2)>svg, .about-values article:nth-child(2)>svg, .working-steps article:nth-child(2)>svg {
+  background: url('/images/paper-grain.svg'), linear-gradient(145deg,#fff2e8,#efc4b1); border-color: #e0b6a2; color: #834734;
+}
+.pricing-card:nth-child(3n+3)>svg, .working-steps article:nth-child(3)>svg {
+  background: url('/images/paper-grain.svg'), linear-gradient(145deg,#f4f9ef,#cbdcc6); border-color: #c5d2ba;
+}
+.planning-ticket, .price-panel { background-color: #f1f5eb; }
+.price-panel { top: 120px; }
+.planning-feature, .about-values article {
+  padding: 1.5rem; border: 1px solid var(--clay-line); border-radius: 24px;
+  background: url('/images/paper-grain.svg'), #fffdf8; box-shadow: var(--clay-shadow);
+}
+.planning-feature:nth-child(2), .about-values article:nth-child(2) { background-color: #fcf0e7; }
+.planning-feature:nth-child(3), .about-values article:nth-child(3) { background-color: #eef4ec; }
+.planning-feature:nth-child(4) { background-color: #edf3f7; }
+.about-values { gap: 1.2rem; }
+.about-values h2 { font-size: 1.3rem; }
+.support-panel { background-color: #f4f6ee; border-radius: 32px 32px 32px 10px; }
+.custom-panel { background-color: #f5e5d7; color: var(--ink); }
+.custom-panel h2 { color: var(--navy); }
+.custom-panel .eyebrow { color: var(--teal); }
+.credit { background-color: #fff3d7; }
+.example-panel { background-color: #f8e9dd; border-left: 5px solid var(--coral); }
+.solutions-section { background: url('/images/paper-grain.svg'), #eaf1e7; }
+.bundle-table { background: #fffdf780; }
+.bundle-table thead { background: #dbe7d6; color: var(--navy); }
+.bundle-table th, .bundle-table td { border-color: #d3ddcc; }
+.contact-form { background-color: #fffdf8; }
+.contact-form input, .contact-form textarea { border-radius: 12px; background: #fcfaf6; border-color: #d9d6ca; }
+.contact-info { padding: 1.5rem; border: 1px solid var(--clay-line); border-radius: 28px; background: url('/images/paper-grain.svg'), #f5e8dc; align-self: start; }
+.prose { background: #fffdf8; border: 1px solid var(--clay-line); border-radius: 24px; padding: 2.5rem; box-shadow: var(--clay-shadow); }
+.working-together { background: url('/images/paper-grain.svg'), #f3e6da; color: var(--muted); border-block: 1px solid var(--clay-line); }
+.working-heading h2, .working-steps h3 { color: var(--navy); }
+.working-heading .eyebrow { color: var(--teal); }
+.working-steps { gap: 1.2rem; }
+.working-steps article { padding: 1.4rem; background: url('/images/paper-grain.svg'), #fffaf2; border: 1px solid var(--clay-line); border-radius: 24px; box-shadow: var(--clay-shadow); }
+.home-faq .faq-list details { background: #fffdf8; border: 1px solid #e2ddd1; border-radius: 16px; margin-bottom: .6rem; padding-inline: 1rem; }
+.home-faq .faq-list details[open] { background: #f1f5ed; }
+.home-faq .faq-list details>p { padding-bottom: 1rem; }
+.final-cta, .home-refresh .final-cta {
+  background: url('/images/paper-grain.svg'), linear-gradient(110deg, #edf2e7, #f6e7d9);
+  color: var(--navy); border-block: 1px solid var(--clay-line); padding-block: 2.4rem;
+  content-visibility: visible;
+}
+.final-cta h2, .home-refresh .final-cta h2 { color: var(--navy); }
+.final-cta .eyebrow { color: var(--teal); }
+.final-cta .small { color: var(--muted); }
+.final-inner { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(210px, 1fr); gap: 3rem; align-items: center; }
+.final-inner .page-art { max-width: 275px; }
+.final-copy .button { margin-top: 1.1rem; }
+.site-footer { background: url('/images/paper-grain.svg'), #f5eee4; border-top: 4px solid #dca68c; }
+.booking-dialog { border-radius: 24px; background: url('/images/paper-grain.svg'), var(--paper); }
+@media (hover:hover) {
+  .pricing-card { transition: transform .2s ease, box-shadow .2s ease; }
+  .pricing-card:hover { transform: translateY(-3px); box-shadow: 0 7px 0 #ded4c433, 0 15px 25px -20px #70543d77; }
+}
+@media (max-width:1080px) {
+  .illustrated-hero { gap: 1.5rem; grid-template-columns: minmax(0,1.5fr) minmax(220px,1fr); }
+  .about-values article, .planning-feature, .working-steps article { padding: 1.15rem; }
+}
+@media (max-width:800px) {
+  .illustrated-hero { grid-template-columns: minmax(0,1fr) 220px; gap: 1.3rem; }
+  .illustrated-hero h1 { font-size: 2.5rem; }
+  .price-panel { position: static; }
+  .about-values { grid-template-columns: 1fr; }
+  .final-inner { grid-template-columns: minmax(0,1.7fr) minmax(150px,1fr); gap: 1.5rem; }
+  .planning-ticket .page-art { max-width: 170px; }
+}
+@media (max-width:600px) {
+  .page-hero { padding-block: 2rem; }
+  .illustrated-hero { grid-template-columns: 1fr; gap: 1rem; }
+  .illustrated-hero>.page-art { max-width: 180px; margin-top: .3rem; }
+  .illustrated-hero h1 { font-size: 2.5rem; }
+  .planning-ticket .page-art { max-width: 150px; }
+  .planning-feature, .about-values article, .working-steps article { padding: 1.25rem; }
+  .prose { padding: 1.3rem; }
+  .final-inner { grid-template-columns: 1fr; gap: 1rem; }
+  .final-inner .page-art { max-width: 165px; }
+  .contact-info { padding: 1.25rem; }
+}
+@media (prefers-reduced-motion:reduce) { .pricing-card { transition: none; }.pricing-card:hover { transform: none; } }
+
+/* Keep supporting text readable at every breakpoint, including the mobile header. */
+:is(.new-hero-copy .eyebrow, .price-panel>.eyebrow, .custom-panel .eyebrow,
+    .eyebrow, .site-header .tagline, .site-footer .tagline, .tagline,
+    .hero-reassurance, .stage-label, .solution-category, .preview-caption,
+    .contact-form label span, .booking-dock span, .source-note, .footer-line) {
+  font-size: max(.7rem, 14px);
+  line-height: 1.5;
+}
+.preview-controls button, .mobile-menu summary { font-size: max(.7rem, 14px); }
+.preview-event p, .preview-event strong { font-size: max(.8rem, 16px); }
+.solution-preview-footer p>span { font-size: max(.8rem, 16px); }
+.bundle-table thead th { font-size: max(.75rem, 14px); }

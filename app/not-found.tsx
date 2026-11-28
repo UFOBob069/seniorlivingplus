@@ -1,0 +1,3 @@
+import { pageMetadata } from '@/content/metadata';
+export const metadata=pageMetadata('Page not found','This page could not be found. Explore Senior Living Plus solutions and prices, or return to the home page.','/404');
+export default function NotFound(){return <section className="section not-found"><div className="wrap"><p className="eyebrow">Page not found</p><h1>Let’s get you<br/>{' '}<span>back on track.</span></h1><p>We couldn’t find this page. You can start at home or explore our solutions and prices.</p><div className="hero-actions"><a className="button" href="/">Back to home</a><a className="button secondary" href="/pricing">Solutions & prices</a></div></div></section>;}

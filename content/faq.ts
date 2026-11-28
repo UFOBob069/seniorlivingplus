@@ -1,0 +1,34 @@
+export const faqs: {question: string; answer: string}[] = [
+  {
+    "question": "Is Senior Living Plus a care provider or placement agency?",
+    "answer": "No. We build custom software solutions for senior living companies to help their teams work more efficiently. We don't provide care, rank communities or refer residents."
+  },
+  {
+    "question": "Do you handle resident medical or clinical information?",
+    "answer": "No. We never touch resident clinical records, medication records (eMAR), care notes or diagnoses. Inquiry forms ask only for contact details, care level of interest and timing. Calls are not recorded by default, and family updates carry community news only."
+  },
+  {
+    "question": "Is the price really fixed?",
+    "answer": "Yes. Each item has one set price, written into your scope before we start. If you want something extra, we quote it first, and nothing is added without your OK."
+  },
+  {
+    "question": "How long does a build take?",
+    "answer": "After the Software Planning Session, you receive your written plan within two weeks. Single solutions take about 3–4 weeks, and bundles about 6–10 weeks, depending on how many pieces you choose."
+  },
+  {
+    "question": "What does monthly support include?",
+    "answer": "Support whenever you need it by email at hello@seniorlivingplus.com, plus hosting, updates, fixes, small changes and a monthly check-in. Monthly plans are optional."
+  },
+  {
+    "question": "Do we have to replace our existing software?",
+    "answer": "No. We build around your existing systems wherever practical. You own every account and all your data."
+  },
+  {
+    "question": "Is the website accessible?",
+    "answer": "We design to WCAG 2.2 AA, with large type and strong contrast, because it's simply good practice for older adults and their families. Accessibility is an ongoing practice, not a guarantee."
+  },
+  {
+    "question": "Do you text families or staff without permission?",
+    "answer": "No. Texts go only to people who opted in. Every text includes a way to opt out, and business texting is registered with the phone carriers."
+  }
+];
