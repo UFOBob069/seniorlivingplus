@@ -63,3 +63,11 @@ Computed text contrast checks found no remaining failures in the sampled default
 - Browser verified that missing SMTP configuration produces an honest error, retains all entered fields and restores the submit button.
 - Vercel DNS publishes both Namecheap MX records at priority 10, SPF, the subscription's DKIM key and DMARC in monitoring mode. Confirmed via public DNS on 1.1.1.1.
 - Pending: Namecheap subscription activation, creation of hello mailbox, SMTP_PASSWORD stored securely in Vercel Production, redeployment and real inbox-delivery verification. No email delivery is claimed yet.
+
+## Conversion and readability — November 27, 2026
+
+- Free intro CTA in hero, header, final CTA and fixed dock. Distinct paid planning email links; no placeholder destinations or JavaScript-dependent booking dialogs.
+- No phone/address per owner. Draft markers removed. /faq added; /audit redirect, prices, credit window and at-cost phone/text fees preserved.
+- Interactive tracker concept labels fictional data. Browser confirmed selection changes details and aria-pressed.
+- Desktop hero body 21px, supporting body 20px, dark text. At 1440px and 390px: no horizontal overflow.
+- Browser verified populated email draft handoff retains entries and instructs visitors to press Send in their email app. SMTP inbox delivery remains unverified pending mailbox credentials.

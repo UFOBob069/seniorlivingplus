@@ -5,6 +5,7 @@ import { site } from '@/content/site';
 import './globals.css';
 import './refresh.css';
 import './site-theme.css';
+import './conversion.css';
 const font = Atkinson_Hyperlegible({ subsets:['latin'], weight:['400','700'], display:'swap', fallback:['Arial','sans-serif'] });
 export const metadata: Metadata = { metadataBase: new URL(site.url), title:{default:site.name,template:`%s | ${site.name}`}, description:'Custom software solutions that help senior living companies reduce repetitive work, connect systems and run more efficiently.', openGraph:{siteName:site.name,locale:'en_US',type:'website'}, twitter:{card:'summary_large_image'} };
 export default function RootLayout({children}:{children:React.ReactNode}) {
