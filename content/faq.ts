@@ -1,5 +1,5 @@
 export const faqs: {question: string; answer: string}[] = [
-  { question: "What happens on the free intro call?", answer: "We spend 15 minutes learning about your team, the work you want to simplify and whether we can help. No preparation or purchase is required. Use the booking button to email us a few times that work for you." },
+  { question: "What happens on the free intro call?", answer: "We spend 15 minutes learning about your team, the work you want to simplify and whether we can help. No preparation or purchase is required. Choose an available time on our Google booking page. Your confirmation includes the Google Meet details." },
   { question: "How is the $950 planning session different?", answer: "The free intro is a short conversation to see if we are a fit. The $950 Software Planning Session maps your workflows and produces a written scope and fixed-price proposal within two weeks. The full $950 is credited toward a build or bundle signed within 30 days after you receive your written software plan." },
   {
     "question": "Is Senior Living Plus a care provider or placement agency?",

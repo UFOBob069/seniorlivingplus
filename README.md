@@ -40,7 +40,7 @@ The font is downloaded during the build through `next/font` and served from the 
 
 ## Booking and contact
 
-The primary CTA offers a free 15-minute intro call and opens a prefilled email to hello@seniorlivingplus.com. The paid $950 planning session has its own email link. Both work without JavaScript. No calendar account is required. Phone and mailing address are intentionally omitted at the owner's request.
+The primary CTA offers a free 15-minute intro call through the supplied Google appointment page. The paid $950 planning session keeps its separate email link. Both work without site JavaScript. Phone and mailing address are intentionally omitted at the owner's request.
 
 The contact page detects SMTP_PASSWORD on the server. Without it, the form opens an email draft for the visitor to review and send; it never claims that a draft has been delivered. With it configured, server-side SMTP delivery is enabled. Finish mailbox activation and verify real delivery before relying on the inbox for outreach.
 

@@ -3,7 +3,7 @@ export const site = {
   tagline: 'Software solutions for senior living companies',
   url: 'https://seniorlivingplus.com',
   email: 'hello@seniorlivingplus.com',
-  booking: 'mailto:hello@seniorlivingplus.com?subject=Free%2015-minute%20intro%20call&body=Hi%20Senior%20Living%20Plus%2C%0A%0AI%27d%20like%20to%20arrange%20a%20free%2015-minute%20intro%20call.%0A%0ACommunity%3A%0AA%20few%20times%20that%20work%20for%20me%20%28with%20time%20zone%29%3A%0A',
+  booking: 'https://calendar.app.google/6P5kPHz51UoVQnvH8',
   planningBooking: 'mailto:hello@seniorlivingplus.com?subject=Software%20Planning%20Session%20%28%24950%29&body=Hi%20Senior%20Living%20Plus%2C%0A%0AI%27d%20like%20to%20arrange%20a%20%24950%20Software%20Planning%20Session.%0A%0ACommunity%3A%0ATimes%20that%20work%20for%20me%3A%0A',
   phone: '',
   address: '',
