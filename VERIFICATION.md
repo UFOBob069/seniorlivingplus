@@ -54,3 +54,12 @@ The peach custom-build panel inherited white text from its former dark theme. It
 Checked all 12 pages at 360, 768 and 1280 pixels. Found and fixed the same inherited-white-text issue in bundle table headings. All sampled text uses Atkinson Hyperlegible with the same Arial/sans-serif fallback. Supporting labels, captions, table headers, mobile navigation and footer text now have a 14px minimum; product-example text and solution price details use a 16px minimum. No horizontal overflow was found in the 36 responsive checks.
 
 Computed text contrast checks found no remaining failures in the sampled default-page states after the fixes. These checks composite CSS background colors and do not replace a full accessibility audit of every image, gradient, interaction or state. The final tablet recheck covered all 12 pages after the footer-size correction, with no text below 14px and no detected contrast failures. Production build and TypeScript passed. Both previews were refreshed.
+
+## Contact email integration — November 27, 2026
+
+- Added server-side Namecheap SMTP delivery to hello@seniorlivingplus.com with the visitor address in Reply-To.
+- TypeScript and production build passed. Six automated backend tests passed (recipient isolation, validation/header injection, origin/body limits, honeypot, SMTP failure, rate limit).
+- All 12 pages, site metadata/assets, seven legacy redirects and absence of phone fields passed regression checks.
+- Browser verified that missing SMTP configuration produces an honest error, retains all entered fields and restores the submit button.
+- Vercel DNS publishes both Namecheap MX records at priority 10, SPF, the subscription's DKIM key and DMARC in monitoring mode. Confirmed via public DNS on 1.1.1.1.
+- Pending: Namecheap subscription activation, creation of hello mailbox, SMTP_PASSWORD stored securely in Vercel Production, redeployment and real inbox-delivery verification. No email delivery is claimed yet.
