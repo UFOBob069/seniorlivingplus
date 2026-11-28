@@ -20,6 +20,7 @@ export function BookingDock() {
 export function Footer() {
   return <footer className="site-footer"><div className="wrap"><div className="footer-top"><Brand /><div><a className="contact-link" href={`mailto:${site.email}`}><Mail size={20} aria-hidden="true" />{site.email}</a></div></div>
     <nav className="footer-nav" aria-label="Footer navigation"><a href="/pricing">Solutions & prices</a><a href="/planning-session">Software planning</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/faq">FAQ</a><a href="/privacy">Privacy</a></nav>
+    <nav className="footer-nav" aria-label="Senior living software guides"><a href="/custom-software-for-senior-living">Software for boutique communities</a><a href="/senior-living-workflow-automation">Workflow automation guide</a></nav>
     <p className="source-note">{sources}</p><p className="footer-line">Senior Living Plus is a service of Eagan Digital LLC{site.address && <> · {site.address}</>}</p>
   </div></footer>;
 }

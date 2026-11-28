@@ -12,7 +12,7 @@ export const metadata = pageMetadata('Custom software for senior living companie
 export default function Home() {
   return <div className="home-refresh">
     <section className="new-hero"><div className="wrap new-hero-grid">
-      <div className="new-hero-copy"><p className="eyebrow">Software solutions for senior living companies</p><h1>Less busywork.<br />More time for<br />{' '}<span>your community.</span></h1><p className="hero-description">We build custom software that cuts repetitive work, connects your systems and helps your team run more efficiently.</p><div className="hero-actions"><BookingButton /><a className="text-link" href="#solutions">Explore solutions</a></div><p className="hero-reassurance"><Check size={17} aria-hidden="true" /> Free 15-minute intro. No purchase or preparation required.</p></div>
+      <div className="new-hero-copy"><p className="eyebrow">Software solutions for senior living companies</p><h1>Less busywork.<br />More time for<br />{' '}<span>your community.</span></h1><p className="hero-description">Custom software for boutique senior living communities in Florida. We cut repetitive work, connect your systems and help your team run more efficiently.</p><div className="hero-actions"><BookingButton /><a className="text-link" href="#solutions">Explore solutions</a></div><p className="hero-reassurance"><Check size={17} aria-hidden="true" /> Free 15-minute intro. No purchase or preparation required.</p></div>
       <InquiryPreview />
     </div></section>
     <section id="how" className="planning-intro"><div className="wrap planning-intro-inner">

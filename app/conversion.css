@@ -103,3 +103,19 @@
 .site-header .header-inner { padding-block: .5rem; }
 .booking-dock { max-width: calc(100% - 3rem); }
 @media (max-width:800px) { .booking-dock { max-width: none; } }
+
+/* Readable, focused guides for senior living operators. */
+.resource-layout {display:grid;grid-template-columns:minmax(0, 2fr) minmax(0, 1fr);gap:3rem;align-items:start}
+.resource-copy {max-width:70ch;color:#293e50}
+.resource-copy h2 {font-size:1.8rem;margin:2.5rem 0 1rem;color:var(--navy);line-height:1.2}
+.resource-copy h2:first-child {margin-top:0}
+.resource-copy h3 {font-size:1.25rem;margin:1.6rem 0 .7rem;color:var(--navy)}
+.resource-copy p {margin:0 0 1.1rem}
+.resource-copy ul,.resource-copy ol {padding-left:1.4rem;margin:1rem 0 1.5rem}
+.resource-copy li {margin-bottom:.8rem}
+.resource-copy a {color:#145b5d;text-decoration:underline;text-underline-offset:.18em}
+.resource-aside {padding:1.5rem;background:#f0e4d5;border:1px solid #d8c9b8;border-radius:24px;color:#293e50}
+.resource-aside h2 {font-size:1.5rem;line-height:1.2;margin:.7rem 0 1rem;color:var(--navy)}
+.resource-aside .button {white-space:normal;text-align:center;margin:.6rem 0}
+.resource-aside .small {font-size: max(.9rem,18px);line-height:1.5}
+@media(max-width:900px){.resource-layout{grid-template-columns:1fr;gap:2rem}.resource-aside{max-width:34rem}}

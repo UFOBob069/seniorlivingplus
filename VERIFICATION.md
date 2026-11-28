@@ -71,3 +71,12 @@ Computed text contrast checks found no remaining failures in the sampled default
 - Interactive tracker concept labels fictional data. Browser confirmed selection changes details and aria-pressed.
 - Desktop hero body 21px, supporting body 20px, dark text. At 1440px and 390px: no horizontal overflow.
 - Browser verified populated email draft handoff retains entries and instructs visitors to press Send in their email app. SMTP inbox delivery remains unverified pending mailbox credentials.
+
+
+## Search discovery update — November 27, 2026
+
+Added two distinct, internally linked pages for boutique senior living custom software and workflow automation, with unique metadata and canonical URLs. Both are included in the XML sitemap. Updated the homepage positioning to focus on boutique Florida communities.
+
+Validation: production build and TypeScript passed; all 15 public pages passed HTTP, title, description, canonical, heading, internal-link and price checks. Existing redirects and contact endpoint validation passed. Reviewed desktop layout and mobile guide at 390px with no horizontal overflow.
+
+Google Search Console domain ownership was verified through Vercel DNS under the owner's personal Gmail. The homepage indexing request was accepted. Indexing is Google's decision; the new property initially reports processing data.
