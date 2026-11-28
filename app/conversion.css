@@ -83,3 +83,23 @@
 .about-leadership p:not(.eyebrow) { color: #293e50; font-size: 1rem; line-height: 1.65; }
 .about-leadership p+p { margin-top: 1rem; }
 @media (max-width:800px) { .about-leadership { grid-template-columns: 1fr; gap: 1.2rem; } }
+
+/* Keep brand context and section labels as readable as supporting copy. */
+.site-header .brand .tagline,
+.site-footer .brand .tagline {
+  font-size: max(.9rem, 18px);
+  line-height: 1.5;
+  color: #293e50;
+}
+.eyebrow.eyebrow {
+  font-size: max(.9rem, 18px);
+  line-height: 1.5;
+  letter-spacing: .04em;
+  color: #174f51;
+}
+.booking-dock.booking-dock strong { font-size: max(1rem, 20px); line-height: 1.4; }
+.booking-dock.booking-dock span { font-size: max(.95rem, 19px); line-height: 1.5; }
+.booking-dock.booking-dock .button { font-size: max(.95rem, 19px); }
+.site-header .header-inner { padding-block: .5rem; }
+.booking-dock { max-width: calc(100% - 3rem); }
+@media (max-width:800px) { .booking-dock { max-width: none; } }
