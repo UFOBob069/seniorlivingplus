@@ -11,11 +11,11 @@ export const faqs: {question: string; answer: string}[] = [
   },
   {
     "question": "Is the price really fixed?",
-    "answer": "Yes. Each item has one set price, written into your scope before we start. If you want something extra, we quote it first, and nothing is added without your OK."
+    "answer": "Yes. Listed packages have a set price for their agreed scope. Custom offerings such as AI answering receive a fixed setup quote after planning, with ongoing usage and support costs explained separately. If you want something extra, we quote it first, and nothing is added without your OK."
   },
   {
     "question": "How long does a build take?",
-    "answer": "After the Software Planning Session, you receive your written plan within two weeks. Single solutions take about 3–4 weeks, and bundles about 6–10 weeks, depending on how many pieces you choose."
+    "answer": "After the Software Planning Session, you receive your written plan within two weeks. Our listed fixed-price solutions take about 3–4 weeks, and bundles about 6–10 weeks. Custom AI answering timelines are agreed after defining the call flow and integrations."
   },
   {
     "question": "What does monthly support include?",
@@ -32,5 +32,6 @@ export const faqs: {question: string; answer: string}[] = [
   {
     "question": "Do you text families or staff without permission?",
     "answer": "No. Texts go only to people who opted in. Every text includes a way to opt out, and business texting is registered with the phone carriers."
-  }
+  },
+  {"question": "Can you build an AI answering service for our community?", "answer": "Yes. We can custom build an AI voice assistant for incoming calls, approved community questions, tour requests and staff handoffs. It can cover after-hours or overflow calls and connect to supported systems within the agreed scope. The assistant identifies itself as AI. Setup, timeline and ongoing costs are quoted after planning. It handles general inquiries, not medical advice or emergency response."}
 ];

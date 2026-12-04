@@ -1,14 +1,14 @@
-import { MessagesSquare, PanelsTopLeft, UsersRound, Megaphone, ClipboardCheck, ChartNoAxesCombined, Check } from 'lucide-react';
+import { MessagesSquare, PanelsTopLeft, UsersRound, Megaphone, ClipboardCheck, ChartNoAxesCombined, PhoneCall, Check } from 'lucide-react';
 import { solutions } from '@/content/solutions';
 import { faqs } from '@/content/faq';
 import { planningCredit, planningPrice, prices, money, bundles, extraCommunity } from '@/content/pricing';
 import { site } from '@/content/site';
-export const icons = [MessagesSquare, PanelsTopLeft, UsersRound, Megaphone, ClipboardCheck, ChartNoAxesCombined];
+export const icons = [MessagesSquare, PanelsTopLeft, UsersRound, Megaphone, ClipboardCheck, ChartNoAxesCombined, PhoneCall];
 export function SolutionCards() {
-  return <div className="solution-grid">{solutions.map((solution,i)=>{const Icon=icons[i];return <article className="solution-card" key={solution.slug}>
+  return <div className="solution-grid">{solutions.map((solution,i)=>{const Icon=icons[i];const price=prices[solution.slug];return <article className="solution-card" key={solution.slug}>
     <span className="icon-box"><Icon size={28} strokeWidth={1.6} aria-hidden="true" /></span><h3><a href={`/solutions/${solution.slug}`}>{solution.name}</a></h3>
     <dl><dt>The problem</dt><dd>{solution.problem}</dd><dt>What it does</dt><dd>{solution.does}</dd><dt>Why it matters</dt><dd>{solution.why}</dd></dl>
-    <div className="card-bottom"><p className="price">{money(prices[solution.slug].setup)} setup <span>· {money(prices[solution.slug].monthly)}/month</span></p><p className="small">Ready in about {solution.weeks} weeks</p><a className="text-link" href={`/solutions/${solution.slug}`}>Explore this solution<span className="sr-only">: {solution.name}</span></a></div>
+    <div className="card-bottom"><p className="price">{price ? <>{money(price.setup)} setup <span>· {money(price.monthly)}/month</span></> : 'Custom quote'}</p><p className="small">{solution.weeks ? `Ready in about ${solution.weeks} weeks` : 'Scope, timing and ongoing costs agreed before we build'}</p><a className="text-link" href={`/solutions/${solution.slug}`}>Explore this solution<span className="sr-only">: {solution.name}</span></a></div>
   </article>})}</div>;
 }
 export function BundleTable() {
