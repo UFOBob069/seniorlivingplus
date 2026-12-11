@@ -80,3 +80,10 @@ Added two distinct, internally linked pages for boutique senior living custom so
 Validation: production build and TypeScript passed; all 15 public pages passed HTTP, title, description, canonical, heading, internal-link and price checks. Existing redirects and contact endpoint validation passed. Reviewed desktop layout and mobile guide at 390px with no horizontal overflow.
 
 Google Search Console domain ownership was verified through Vercel DNS under the owner's personal Gmail. The homepage indexing request was accepted. Indexing is Google's decision; the new property initially reports processing data.
+
+
+## Visual homepage feed — December 11, 2026
+
+Replaced the long homepage demo, planning pitch, price tables and FAQ block with a compact introduction, seven visual solution cards, story-style navigation, a three-step overview and a short closing invitation. All detailed content remains reachable through solution, pricing, planning and FAQ links. Booking stays available in the header and sticky dock.
+
+Validated the production build and TypeScript, all 16 public pages for HTTP status, metadata, heading count and internal links, all seven homepage solution destinations, booking URL and pricing-page amounts. Reviewed desktop and 390px mobile layouts without page overflow; checked carousel arrows, direct topic selection, keyboard Home navigation and disabled end controls. Concept previews are labeled as illustrative. Homepage copy is roughly half the previous visible reading load.
