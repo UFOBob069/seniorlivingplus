@@ -1,6 +1,4 @@
-"use client";
-import { useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpRight, PhoneCall, MessagesSquare, UsersRound, PanelsTopLeft, Megaphone, ClipboardCheck, ChartNoAxesCombined, Check, CalendarDays } from 'lucide-react';
+import { ArrowUpRight, PhoneCall, MessagesSquare, UsersRound, PanelsTopLeft, Megaphone, ClipboardCheck, ChartNoAxesCombined, Check, CalendarDays } from 'lucide-react';
 
 const stories = [
   { slug: 'ai-answering-service', label: 'AI answering', title: 'A friendly hello. Even after hours.', caption: 'Custom call flows, helpful answers and handoffs to your team.', Icon: PhoneCall, tone: 'peach', kind: 'voice' },
@@ -25,25 +23,12 @@ function MiniScene({kind}: {kind:string}) {
 }
 
 export function SolutionFeed() {
-  const track = useRef<HTMLDivElement>(null);
-  const [position,setPosition] = useState({start:0,end:2,atStart:true,atEnd:false});
-  function updatePosition() {
-    const el=track.current; if(!el) return;
-    const cards=Array.from(el.children) as HTMLElement[];
-    const visible=cards.map((card,index)=>({index,left:card.offsetLeft-el.scrollLeft,right:card.offsetLeft+card.offsetWidth-el.scrollLeft})).filter(card=>card.right>30&&card.left<el.clientWidth-30);
-    setPosition({start:visible[0]?.index??0,end:visible.at(-1)?.index??0,atStart:el.scrollLeft<4,atEnd:el.scrollLeft+el.clientWidth>=el.scrollWidth-4});
-  }
-  function moveTo(index:number) {
-    const el=track.current;const card=el?.children[Math.max(0,Math.min(index,stories.length-1))] as HTMLElement|undefined;
-    if(el&&card) el.scrollTo({left:card.offsetLeft,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
-  }
   return <section className="feed-solutions" id="solutions" aria-labelledby="feed-heading">
     <div className="wrap"><div className="feed-heading"><div><p className="eyebrow">Made for your community</p><h2 id="feed-heading">See what’s possible.</h2></div><a className="text-link" href="/pricing">All prices <ArrowUpRight size={20} aria-hidden="true"/></a></div>
-      <div className="story-tabs" role="group" aria-label="Jump to a solution">{stories.map(({slug,label,Icon,tone},i)=><button key={slug} type="button" onClick={()=>moveTo(i)} aria-controls="solution-feed-track"><span className={`story-ring tone-${tone}`}><Icon size={26} strokeWidth={1.6} aria-hidden="true"/></span><span>{label}</span></button>)}</div>
-      <div className="feed-track" id="solution-feed-track" ref={track} onScroll={updatePosition} tabIndex={0} role="region" aria-label="Swipeable solutions" onKeyDown={event=>{if(event.target!==event.currentTarget||event.ctrlKey||event.metaKey||event.altKey)return;if(event.key==='ArrowRight'){event.preventDefault();moveTo(position.start+1);}if(event.key==='ArrowLeft'){event.preventDefault();moveTo(position.start-1);}if(event.key==='Home'){event.preventDefault();moveTo(0);}if(event.key==='End'){event.preventDefault();moveTo(stories.length-1);}}}>
+      <div className="service-feed">
         {stories.map(({slug,label,title,caption,Icon,tone,kind},index)=><article className="feed-post" key={slug} aria-label={`${label}, solution ${index+1} of ${stories.length}`}><div className={`post-picture tone-${tone}`}><div className="post-label"><Icon size={20} aria-hidden="true"/>{label}</div><MiniScene kind={kind}/><span className="post-example">Concept preview</span></div><div className="post-caption"><h3><a href={`/solutions/${slug}`}>{title}</a></h3><p>{caption}</p><a className="post-open" href={`/solutions/${slug}`} aria-label={`Learn more about ${label}`}>Learn more <ArrowUpRight size={21} aria-hidden="true"/></a></div></article>)}
       </div>
-      <div className="feed-controls"><p>Swipe or browse <span aria-hidden="true">→</span><span className="feed-fiction">Illustrative concepts, not live activity.</span></p><div><button type="button" onClick={()=>moveTo(position.start-1)} disabled={position.atStart} aria-label="Previous solutions" aria-controls="solution-feed-track"><ArrowLeft aria-hidden="true"/></button><button type="button" onClick={()=>moveTo(position.start+1)} disabled={position.atEnd} aria-label="Next solutions" aria-controls="solution-feed-track"><ArrowRight aria-hidden="true"/></button></div></div>
+      <p className="feed-fiction">Illustrative concepts, not live activity.</p>
     </div>
   </section>;
 }
