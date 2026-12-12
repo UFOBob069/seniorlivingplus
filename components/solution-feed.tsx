@@ -24,11 +24,10 @@ function MiniScene({kind}: {kind:string}) {
 
 export function SolutionFeed() {
   return <section className="feed-solutions" id="solutions" aria-labelledby="feed-heading">
-    <div className="wrap"><div className="feed-heading"><div><p className="eyebrow">Made for your community</p><h2 id="feed-heading">See what’s possible.</h2></div><a className="text-link" href="/pricing">All prices <ArrowUpRight size={20} aria-hidden="true"/></a></div>
+    <div className="wrap"><div className="feed-heading"><div><p className="eyebrow">Custom solutions we can build</p><h2 id="feed-heading">See what’s possible.</h2></div><a className="text-link" href="/pricing">All prices <ArrowUpRight size={20} aria-hidden="true"/></a></div>
       <div className="service-feed">
-        {stories.map(({slug,label,title,caption,Icon,tone,kind},index)=><article className="feed-post" key={slug} aria-label={`${label}, solution ${index+1} of ${stories.length}`}><div className={`post-picture tone-${tone}`}><div className="post-label"><Icon size={20} aria-hidden="true"/>{label}</div><MiniScene kind={kind}/><span className="post-example">Concept preview</span></div><div className="post-caption"><h3><a href={`/solutions/${slug}`}>{title}</a></h3><p>{caption}</p><a className="post-open" href={`/solutions/${slug}`} aria-label={`Learn more about ${label}`}>Learn more <ArrowUpRight size={21} aria-hidden="true"/></a></div></article>)}
+        {stories.map(({slug,label,title,caption,Icon,tone,kind},index)=><article className="feed-post" key={slug} aria-label={`${label}, solution ${index+1} of ${stories.length}`}><div className={`post-picture tone-${tone}`}><div className="post-label"><Icon size={20} aria-hidden="true"/>{label}</div><MiniScene kind={kind}/></div><div className="post-caption"><h3><a href={`/solutions/${slug}`}>{title}</a></h3><p>{caption}</p><a className="post-open" href={`/solutions/${slug}`} aria-label={`Learn more about ${label}`}>Learn more <ArrowUpRight size={21} aria-hidden="true"/></a></div></article>)}
       </div>
-      <p className="feed-fiction">Illustrative concepts, not live activity.</p>
     </div>
   </section>;
 }

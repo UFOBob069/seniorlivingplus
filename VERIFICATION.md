@@ -93,3 +93,9 @@ Validated the production build and TypeScript, all 16 public pages for HTTP stat
 Replaced the horizontal carousel and topic strip with seven cards stacked vertically on desktop and mobile. Each card keeps its concept preview, short caption and solution link. Removed swipe controls and carousel JavaScript.
 
 Production build and TypeScript passed. Browser checks at 1280px and 390px confirmed all seven cards have increasing vertical positions, no page overflow and no horizontal scrolling containers. Reviewed both layouts visually; sticky booking remains available.
+
+## Homepage custom solution wording — December 12, 2026
+
+Removed the repeated Concept preview labels and not-live-activity footer from the homepage. The section now introduces Custom solutions we can build, and the hero caption reads Built around your team. Removed unused label styles.
+
+Production build and TypeScript passed. Generated homepage HTML confirms all seven service cards and the booking URL remain, the custom-build wording is present, and the removed labels and disclaimer are absent.
